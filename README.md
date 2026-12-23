@@ -8,6 +8,6 @@ Bounty: [https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8
 
 Entry program: `main.py` writes the entry to `/output/`.
 
-The plant rates its owner 2/5: a moisture meter bought then ignored,
-and a performative watering on Zoom, closing with a PIP recommendation.
+The plant rates its owner 2/5: a moisture meter bought but never plugged in,
+a performative watering on Zoom, and a leaf-drop threat for the next standup.
 Run `python3 main.py` and read `entry.txt` under `$OUTPUT_DIR`.
