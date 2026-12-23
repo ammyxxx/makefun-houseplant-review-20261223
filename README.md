@@ -7,3 +7,7 @@
 Bounty: [https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
 
 Entry program: `main.py` writes the entry to `/output/`.
+
+The plant rates its owner 2/5: a moisture meter bought then ignored,
+and a performative watering on Zoom, closing with a PIP recommendation.
+Run `python3 main.py` and read `entry.txt` under `$OUTPUT_DIR`.
